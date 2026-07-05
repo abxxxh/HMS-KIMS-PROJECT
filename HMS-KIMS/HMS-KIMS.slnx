@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Project Path="../HMS-KIMS.API/HMS-KIMS.API.csproj" />
+  <Project Path="../HMS-KIMS.Application/HMS-KIMS.Application.csproj" />
+  <Project Path="../HMS-KIMS.Domain/HMS-KIMS.Domain.csproj" />
+  <Project Path="../HMS-KIMS.Infrastructure/HMS-KIMS.Infrastructure.csproj" />
+</Solution>

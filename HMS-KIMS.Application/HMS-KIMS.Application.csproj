@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\HMS-KIMS.Domain\HMS-KIMS.Domain.csproj" />
+    <ProjectReference Include="..\HMS-KIMS.Infrastructure\HMS-KIMS.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

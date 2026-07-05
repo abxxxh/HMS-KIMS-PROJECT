@@ -1,10 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Microsoft.EntityFrameworkCore;
 
 namespace HMS_KIMS.Infrastructure.Data
 {
-    internal class HMSKIMSDbContext
+    public class HMSKIMSDbContext : DbContext
     {
+        public HMSKIMSDbContext(DbContextOptions<HMSKIMSDbContext> options)
+            : base(options)
+        {
+        }
+
+        // DbSets will be added here
+        // Example:
+        // public DbSet<Patient> Patients { get; set; }
     }
 }
